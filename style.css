@@ -798,6 +798,14 @@ section {
     z-index: 1;
 }
 
+.infantil-card p {
+    font-size: 15px;
+    color: var(--ink-muted);
+    margin-bottom: 22px;
+    position: relative;
+    z-index: 1;
+}
+
 .infantil-card>div:first-child p {
     color: var(--ink-muted);
     font-size: 15px;
