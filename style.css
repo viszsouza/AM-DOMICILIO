@@ -873,6 +873,20 @@ section {
     overflow: hidden;
 }
 
+.img-enf{
+    display: flex;
+    justify-content: center;
+    max-width: 500px;
+    height: 75%;
+    
+}
+
+.enf-visual2{
+    border-radius: 32px 32px 32px 90px;
+    width: 100%;
+    object-fit: cover;
+}
+
 .enf-visual::before {
     content: '';
     position: absolute;
@@ -1325,6 +1339,11 @@ footer {
 
     .enf-visual {
         order: -1;
+    }
+
+    .img-enf{
+        width: 100%;
+        margin: 0 auto;
     }
 
     .feedback-grid {
